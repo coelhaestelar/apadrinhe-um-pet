@@ -254,6 +254,56 @@ header p{
 
 }
 
+/* Ajustes individuais das fotos */
+
+.pet-matilda {
+    object-position: center 0%;
+}
+
+.pet-baunilha {
+    object-position: center 25%;
+}
+
+.pet-bernadete {
+    object-position: center 60%;
+}
+
+.pet-leonardo {
+    object-position: center 10%;
+}
+
+.pet-luigi {
+    object-position: center 35%;
+}
+
+.pet-mel {
+    object-position: center 36%;
+}
+
+.pet-mingau {
+    object-position: center 5%;
+}
+
+.pet-oreo {
+    object-position: center 0%;
+}
+
+.pet-thor {
+    object-position: center 60%;
+}
+
+.pet-tapioca {
+    object-position: center 80%;
+}
+
+.pet-panqueca {
+    object-position: center 35%;
+}
+
+.pet-bolinho {
+    object-position: center 5%;
+}
+
 .pet-info{
 
     padding:24px;
