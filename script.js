@@ -80,11 +80,10 @@ function atualizarResumo() {
    return `
     <div class="item-resumo">
 
-    <strong>🐾 ${item.pet}</strong>
+    <strong> ${item.pet}</strong>
 
     <div class="linha-kit">
         <span>${item.kit}</span>
-        <span class="valor-item">R$ ${item.valor},00</span>
     </div>
 
 </div>
@@ -101,10 +100,13 @@ function atualizarResumo() {
     textoResumo.innerHTML = `
     ${lista.join("")}
 
-    <hr>
+    <hr class="divisor-resumo">
 
-<strong>💙 Total da doação: R$ ${total},00</strong>
+<div class="total-doacao">
 
+    💙 Total da doação: <strong>R$ ${total},00</strong>
+
+</div>
 `;
 
 }
@@ -243,9 +245,13 @@ botaoCopiar.addEventListener("click", async () => {
 
         botaoCopiar.textContent = "✅ Chave copiada!";
 
+        botaoCopiar.style.background = "#25D366";
+
         setTimeout(() => {
 
-            botaoCopiar.textContent = "Copiar chave Pix";
+            botaoCopiar.textContent = "📋 Copiar chave Pix";
+
+            botaoCopiar.style.background = "";
 
         }, 2500);
 
@@ -254,5 +260,41 @@ botaoCopiar.addEventListener("click", async () => {
         alert("Não foi possível copiar a chave Pix.");
 
     }
+
+});   // ← O addEventListener do Pix termina AQUI
+
+
+
+// ===============================
+// BOTÃO VOLTAR AOS PETS
+// ===============================
+
+const botaoVoltar = document.getElementById("voltar-pets");
+
+const secaoPets = document.getElementById("pets");
+
+window.addEventListener("scroll", () => {
+
+    const saiuDaTela = secaoPets.getBoundingClientRect().bottom < 0;
+
+    if(saiuDaTela){
+
+        botaoVoltar.classList.add("mostrar");
+
+    }else{
+
+        botaoVoltar.classList.remove("mostrar");
+
+    }
+
+});
+
+botaoVoltar.addEventListener("click", () => {
+
+    secaoPets.scrollIntoView({
+
+        behavior: "smooth"
+
+    });
 
 });
