@@ -17,7 +17,7 @@ const animais = [
     { id: "baruk", nome: "Baruk", especie: "Cachorro", foto: "assets/img/pets/baruk.webp" },
     { id: "bento", nome: "Bento", especie: "Gato", foto: "assets/img/pets/bento.webp" },
     { id: "berenice", nome: "Berenice", especie: "Cachorro", foto: "assets/img/pets/berenice.webp" },
-    { id: "bernadete", nome: "Bernadete", especie: "Cachorro", foto: "assets/img/pets/bernadete.webp" },
+    { id: "bernadete", nome: "Bernadete", especie: "Cachorro", foto: "assets/img/pets/Bernadete.webp" },
     { id: "black", nome: "Black", especie: "Gato", foto: "assets/img/pets/black.webp" },
     { id: "bob", nome: "Bob", especie: "Cachorro", foto: "assets/img/pets/bob.webp" },
     { id: "bolt", nome: "Bolt", especie: "Cachorro", foto: "assets/img/pets/bolt.webp" },
