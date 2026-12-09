@@ -274,10 +274,10 @@ function atualizarCards() {
 }
 
 
+
 // ===============================
 // ATUALIZA O RESUMO
 // ===============================
-
 
 function atualizarResumo() {
 
@@ -286,49 +286,51 @@ function atualizarResumo() {
     const escolhidos = acolhidos.filter(item => item.kit !== null);
 
     if (escolhidos.length === 0) {
-
         textoResumo.innerHTML = "Ainda falta escolher um pet e um kit.";
-
         return;
-
     }
 
     const lista = escolhidos.map(item => {
 
         return `
-            <div class="item-resumo">
+            <div class="linha-resumo">
+                <span class="pet-resumo">
+                    <strong>${item.pet}</strong>
+                    <small>${item.especie}</small>
+                </span>
 
-                <strong>${item.pet} — ${item.especie}</strong>
+                <span class="kit-resumo">${item.kit}</span>
 
-                <div class="linha-kit">
-                    <span>${item.kit}</span>
-                    <strong>R$ ${item.valor},00</strong>
-                </div>
-
+                <strong class="valor-item">R$ ${item.valor},00</strong>
             </div>
         `;
 
     });
 
     const total = escolhidos.reduce((soma, item) => {
-
         return soma + item.valor;
-
     }, 0);
 
     textoResumo.innerHTML = `
-        ${lista.join("")}
+        <div class="tabela-resumo">
+            <div class="cabecalho-resumo">
+                <span>Pet</span>
+                <span>Sacolinha</span>
+                <span>Valor</span>
+            </div>
+
+            ${lista.join("")}
+        </div>
 
         <hr class="divisor-resumo">
 
         <div class="total-doacao">
-
             💙 Total da doação: <strong>R$ ${total},00</strong>
-
         </div>
     `;
 
 }
+
 
 
 
