@@ -11,11 +11,14 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Projeto Patinhas Quentinhas</title>
+<title>Apadrinhe um Pet | Villa Puppy</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="style.css">
@@ -26,614 +29,107 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 <div class="container">
 
     
-    <header>
+<header>
 
     <img
         src="assets/img/logo.png"
         alt="Villa Puppy Pet Shop"
         class="logo">
 
-    <h1>Projeto Patinhas Quentinhas</h1>
+    <img
+    src="assets/img/logo-apadrinhe-um-pet.png"
+    alt="Apadrinhe um Pet"
+    class="logo-campanha"
+    >
 
     <p class="hero-texto">
-        Ajude um pet a enfrentar o inverno com mais conforto,
-        cuidado e esperança.
+        Mãos que acolhem, patas que agradecem!
     </p>
 
     <p class="hero-descricao">
-        Neste inverno, a Villa Puppy e o Cantinho dos Fofuchos
-        uniram forças para proporcionar mais conforto aos animais
-        acolhidos. Sua doação ajuda na compra de mantinhas,
-        ração, vermífugos e outros itens essenciais para que eles
-        enfrentem o frio com mais segurança.
+        A Villa Puppy e o Cantinho dos Fofuchos se uniram
+        para tornar o Natal dos animais acolhidos pelo abrigo ainda mais especial.
+        Escolha seu afilhado, monte uma sacolinha cheia de carinho e ajude a levar
+        cuidado, saúde e muitos momentos felizes para esses pequenos.
+
+        <b>Neste Natal, seu carinho pode transformar muitas vidas! 💙</b>
     </p>
 
     <a href="#pets" class="botao-principal">
-        <i class="fa-solid fa-paw"></i> Acolha uma patinha
+        <i class="fa-solid fa-paw"></i> Escolher meu afilhado
     </a>
 
     <p class="aviso-campanha">
-        Você receberá fotos ou vídeos<br> mostrando
-        a entrega das doações.
+        Sua contribuição faz a diferença! 💙
+        <br>
+        Você receberá fotos ou vídeos mostrando a entrega das doações.
     </p>
 
 </header>
 
-   <section id="pets">
 
-    <h2>Quem vai receber o seu carinho hoje? <i class="fa-solid fa-paw"></i></h2>
+
+<section id="pets">
+
+    <h2>Quem vai ganhar um presente neste Natal? <i class="fa-solid fa-paw"></i></h2>
 
     <p class="texto-secao">
-
-        Escolha um dos pets participantes da campanha e represente
-        a sua doação. Enquanto ele recebe mais conforto para enfrentar
-        o inverno, sua contribuição também ajuda muitos outros animais
-        acolhidos pelo projeto.
-
+        Escolha um dos pets para apadrinhar e monte uma
+        sacolinha cheia de carinho! Sua contribuição ajuda a garantir
+        alimentação, saúde, higiene e bem-estar para os animais
+        acolhidos pelo O Cantinho dos Fofuchos.
+        <br><br>
+        Cada presente faz a diferença. Escolha seu afilhado e
+        espalhe o espírito de Natal! 💙
     </p>
 
+    <!-- BUSCA DE ANIMAIS -->
+    <div class="filtros-pets">
 
+        <div class="busca-pets">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input
+                type="search"
+                id="busca-pets"
+                placeholder="Buscar pelo nome..."
+                aria-label="Buscar animal pelo nome"
+            >
+        </div>
 
-    <div class="lista-pets">
+        <!-- FILTROS POR ESPÉCIE -->
+        <div class="botoes-filtro">
 
-        <!-- Matilda -->
+            <button class="filtro-ativo" data-especie="todos">
+                Todos
+            </button>
 
-        <div class="pet-card" data-pet="Matilda">
+            <button data-especie="Cachorro">
+                <i class="fa-solid fa-dog"></i> Cachorros
+            </button>
 
-        <span class="selo-pet"><i class="fa-solid fa-paw"></i> Na sua doação</span>
+            <button data-especie="Gato">
+                <i class="fa-solid fa-cat"></i> Gatos
+            </button>
 
-    <img src="assets/img/pets/Matilda.webp"
-     class="pet-foto pet-matilda"
-     alt="Matilda">
+        </div>
 
-
-    <div class="pet-info">
-
-        <h3>Matilda</h3>
-
-        <a href="#kits" class="botao-pet">
-
-            <i class="fa-solid fa-paw"></i> Acolher Matilda
-
-        </a>
-
-    </div>
-
-    </div> 
-
-
-
-        <!-- Baunilha -->
-
-         <div class="pet-card" data-pet="Baunilha">
-                
-        <img
-        src="assets/img/pets/Baunilha.webp"
-        class="pet-foto pet-baunilha"
-     alt="Baunilha">
-
-
-    <div class="pet-info">
-
-        <h3>Baunilha</h3>
-
-        <a href="#kits" class="botao-pet">
-
-            <i class="fa-solid fa-paw"></i> Acolher Baunilha
-
-        </a>
+        <p id="contador-pets" aria-live="polite">
+            Conheça nossos animais!
+        </p>
 
     </div>
 
+    <!-- CARDS GERADOS AUTOMATICAMENTE -->
+    <div class="lista-pets" id="lista-pets">
     </div>
 
-
-
-        <!-- Bernadete -->
-
-        <div class="pet-card" data-pet="Bernadete">
-                
-        <img
-        src="assets/img/pets/Bernadete.webp"
-        class="pet-foto pet-bernadete"
-     alt="Bernadete">
-
-
-    <div class="pet-info">
-
-        <h3>Bernadete</h3>
-
-        <a href="#kits" class="botao-pet">
-
-            <i class="fa-solid fa-paw"></i> Acolher Bernadete
-
-        </a>
-
-    </div>
-
-    </div>
-
-
-
-        <!-- Biscoito -->
-
-        <div class="pet-card" data-pet="Biscoito">
-                
-        <img
-        src="assets/img/pets/Biscoito.webp"
-        alt="Biscoito"
-        class="pet-foto">
-
-
-    <div class="pet-info">
-
-        <h3>Biscoito</h3>
-
-        <a href="#kits" class="botao-pet">
-
-            <i class="fa-solid fa-paw"></i> Acolher Biscoito
-
-        </a>
-
-    </div>
-
-    </div>
-
-
-
-        <!-- Bolinho -->
-
-        <div class="pet-card" data-pet="Bolinho">
-                
-        <img
-        src="assets/img/pets/Bolinho.webp"
-        class="pet-foto pet-bolinho"
-     alt="Bolinho">
-
-
-    <div class="pet-info">
-
-        <h3>Bolinho</h3>
-
-        <a href="#kits" class="botao-pet">
-
-            <i class="fa-solid fa-paw"></i> Acolher Bolinho
-
-        </a>
-
-    </div>
-
-    </div>
-
-
-
-         <!-- Capitu -->
-
-        <div class="pet-card" data-pet="Capitu">
-                
-        <img
-        src="assets/img/pets/Capitu.webp"
-        alt="Capitu"
-        class="pet-foto">
-
-
-    <div class="pet-info">
-
-        <h3>Capitu</h3>
-
-        <a href="#kits" class="botao-pet">
-
-            <i class="fa-solid fa-paw"></i> Acolher Capitu
-
-        </a>
-
-    </div>
-
-    </div>
-
-
-
-
-        <!-- Duquesa -->
-
-        <div class="pet-card" data-pet="Duquesa">
-                
-        <img
-        src="assets/img/pets/Duquesa.webp"
-        alt="Duquesa"
-        class="pet-foto">
-
-
-    <div class="pet-info">
-
-        <h3>Duquesa</h3>
-
-        <a href="#kits" class="botao-pet">
-
-            <i class="fa-solid fa-paw"></i> Acolher Duquesa
-
-        </a>
-
-    </div>
-
-    </div>
-
-
-
-
-        <!-- Jordan -->
-
-        <div class="pet-card" data-pet="Jordan">
-                
-        <img
-        src="assets/img/pets/Jordan.webp"
-        alt="Jordan"
-        class="pet-foto">
-
-
-    <div class="pet-info">
-
-        <h3>Jordan</h3>
-
-        <a href="#kits" class="botao-pet">
-
-            <i class="fa-solid fa-paw"></i> Acolher Jordan
-
-        </a>
-
-    </div>
-
-    </div>
-
-
-
-    
-        <!-- Leonardo -->
-
-        <div class="pet-card" data-pet="Leonardo">
-                
-        <img
-        src="assets/img/pets/Leonardo.webp"
-        class="pet-foto pet-leonardo"
-     alt="Leonardo">
-
-
-    <div class="pet-info">
-
-        <h3>Leonardo</h3>
-
-        <a href="#kits" class="botao-pet">
-
-            <i class="fa-solid fa-paw"></i> Acolher Leonardo
-
-        </a>
-
-    </div>
-
-    </div>
-
-
-
-
-        <!-- Luigi -->
-
-        <div class="pet-card" data-pet="Luigi">
-                
-        <img
-        src="assets/img/pets/Luigi.webp"
-        class="pet-foto pet-luigi"
-     alt="Luigi">
-
-
-    <div class="pet-info">
-
-        <h3>Luigi</h3>
-
-        <a href="#kits" class="botao-pet">
-
-            <i class="fa-solid fa-paw"></i> Acolher Luigi
-
-        </a>
-
-    </div>
-
-    </div>
-
-
-
-
-        <!-- Luma -->
-
-        <div class="pet-card" data-pet="Luma">
-                
-        <img
-        src="assets/img/pets/Luma.webp"
-        alt="Luma"
-        class="pet-foto">
-
-
-    <div class="pet-info">
-
-        <h3>Luma</h3>
-
-        <a href="#kits" class="botao-pet">
-
-            <i class="fa-solid fa-paw"></i> Acolher Luma
-
-        </a>
-
-    </div>
-
-    </div>
-
-
-
-
-        <!-- Mel -->
-
-        <div class="pet-card" data-pet="Mel">
-                
-        <img
-        src="assets/img/pets/Mel.webp"
-        class="pet-foto pet-mel"
-     alt="Mel">
-
-
-    <div class="pet-info">
-
-        <h3>Mel</h3>
-
-        <a href="#kits" class="botao-pet">
-
-            <i class="fa-solid fa-paw"></i> Acolher Mel
-
-        </a>
-
-    </div>
-
-    </div>
-
-
-
-
-        <!-- Mingau -->
-
-        <div class="pet-card" data-pet="Mingau">
-                
-        <img
-        src="assets/img/pets/Mingau.webp"
-        class="pet-foto pet-mingau"
-     alt="Mingau">
-
-
-    <div class="pet-info">
-
-        <h3>Mingau</h3>
-
-        <a href="#kits" class="botao-pet">
-
-            <i class="fa-solid fa-paw"></i> Acolher Mingau
-
-        </a>
-
-    </div>
-
-    </div>
-
-
-
-
-        <!-- Oreo -->
-
-        <div class="pet-card" data-pet="Oreo">
-                
-        <img
-        src="assets/img/pets/Oreo.webp"
-        class="pet-foto pet-oreo"
-     alt="Oreo">
-
-
-    <div class="pet-info">
-
-        <h3>Oreo</h3>
-
-        <a href="#kits" class="botao-pet">
-
-            <i class="fa-solid fa-paw"></i> Acolher Oreo
-
-        </a>
-
-    </div>
-
-    </div>
-
-
-
-
-        <!-- Ozzy -->
-
-        <div class="pet-card" data-pet="Ozzy">
-                
-        <img
-        src="assets/img/pets/Ozzy.webp"
-        alt="Ozzy"
-        class="pet-foto">
-
-
-    <div class="pet-info">
-
-        <h3>Ozzy</h3>
-
-        <a href="#kits" class="botao-pet">
-
-            <i class="fa-solid fa-paw"></i> Acolher Ozzy
-
-        </a>
-
-    </div>
-
-    </div>
-
-
-
-        <!-- Paçoca -->
-
-        <div class="pet-card" data-pet="Paçoca">
-                
-        <img
-        src="assets/img/pets/Paçoca.webp"
-        alt="Paçoca"
-        class="pet-foto">
-
-
-    <div class="pet-info">
-
-        <h3>Paçoca</h3>
-
-        <a href="#kits" class="botao-pet">
-
-            <i class="fa-solid fa-paw"></i> Acolher Paçoca
-
-        </a>
-
-    </div>
-
-    </div>
-
-
-
-
-        <!-- Panqueca -->
-
-        <div class="pet-card" data-pet="Panqueca">
-                
-        <img
-        src="assets/img/pets/Panqueca.webp"
-        class="pet-foto pet-panqueca"
-     alt="Panqueca">
-
-
-    <div class="pet-info">
-
-        <h3>Panqueca</h3>
-
-        <a href="#kits" class="botao-pet">
-
-            <i class="fa-solid fa-paw"></i> Acolher Panqueca
-
-        </a>
-
-    </div>
-
-    </div>
-
-
-
-
-        <!-- Pipoca -->
-
-        <div class="pet-card" data-pet="Pipoca">
-                
-        <img
-        src="assets/img/pets/Pipoca.webp"
-        alt="Pipoca"
-        class="pet-foto">
-
-
-    <div class="pet-info">
-
-        <h3>Pipoca</h3>
-
-        <a href="#kits" class="botao-pet">
-
-            <i class="fa-solid fa-paw"></i> Acolher Pipoca
-
-        </a>
-
-    </div>
-
-    </div>
-
-
-
-        <!-- Pudim -->
-
-        <div class="pet-card" data-pet="Pudim">
-                
-        <img
-        src="assets/img/pets/Pudim.webp"
-        alt="Pudim"
-        class="pet-foto">
-
-
-    <div class="pet-info">
-
-        <h3>Pudim</h3>
-
-        <a href="#kits" class="botao-pet">
-
-            <i class="fa-solid fa-paw"></i> Acolher Pudim
-
-        </a>
-
-    </div>
-
-    </div>
-
-
-
-
-        <!-- Tapioca -->
-
-        <div class="pet-card" data-pet="Tapioca">
-                
-        <img
-        src="assets/img/pets/Tapioca.webp"
-        class="pet-foto pet-tapioca"
-     alt="Tapioca">
-
-
-    <div class="pet-info">
-
-        <h3>Tapioca</h3>
-
-        <a href="#kits" class="botao-pet">
-
-            <i class="fa-solid fa-paw"></i> Acolher Tapioca
-
-        </a>
-
-    </div>
-
-    </div>
-
-
-
-        <!-- Thor -->
-
-        <div class="pet-card" data-pet="Thor">
-                
-        <img
-        src="assets/img/pets/Thor.webp"
-        class="pet-foto pet-thor"
-     alt="Thor">
-
-
-    <div class="pet-info">
-
-        <h3>Thor</h3>
-
-        <a href="#kits" class="botao-pet">
-
-            <i class="fa-solid fa-paw"></i> Acolher Thor
-
-        </a>
-
-    </div>
-
+    <!-- PAGINAÇÃO -->
+    <div id="paginacao-pets" class="paginacao-pets">
     </div>
 
 </section>
+
+   
 
    <section id="kits">
 
@@ -641,81 +137,117 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 
     <p class="texto-secao">
 
-Cada kit representa uma forma de transformar o inverno de um pet. <br>Escolha a opção que faz mais sentido para você.
+Cada kit representa uma forma de transformar o Natal de um pet. <br>Escolha a opção que faz mais sentido para você.
 
 </p>
 
 
-    <div class="lista-kits">
+   
+<!-- SACOLINHAS DE APADRINHAMENTO -->
 
-        <!-- KIT ACONCHEGO -->
+<div class="lista-kits">
 
-        <div
-    class="kit-card"
-    data-kit="Kit Aconchego"
-    data-valor="150">
+    <!-- SACOLINHA PARA GATOS -->
+    <div
+        class="kit-card"
+        data-kit="Sacolinha para Gatos"
+        data-valor="150">
 
-            <h3><i class="fa-solid fa-heart"></i> Kit Aconchego</h3>
+        <img
+            src="assets/img/kit-gatos.png"
+            alt="Ilustração da sacolinha para gatos"
+            class="imagem-kit"
+            loading="lazy">
 
-<span class="tag-kit azul">
-    Um carinho que aquece
-</span>
-            <p class="valor-kit">
-                R$ 150,00
-            </p>
+        <h3>🐱 Sacolinha para Gatos</h3>
 
-            <ul>
+        <span class="tag-kit azul">
+            Um carinho cheio de ronrons
+        </span>
 
-                <li>🧸 Mantinha</li>
+        <p class="valor-kit">R$ 150,00</p>
 
-                <li>🥣 Pacote de ração</li>
-
-            </ul>
-
-        <button class="botao-kit">
-
-            Quero este kit
-
-        </button>
-
-        </div>
-
-        <!-- KIT CUIDADO -->
-
-       <div
-    class="kit-card kit-completo"
-    data-kit="Kit Cuidado Completo"
-    data-valor="250">
-
-<h3>💛 Kit Cuidado Completo</h3>
-
-<span class="tag-kit amarelo">
-    Um abraço que protege
-</span>
-
-            <p class="valor-kit">
-                R$ 250,00
-            </p>
-
-            <ul>
-
-                <li>🧸 Mantinha</li>
-
-                <li>🥣 Pacote de ração</li>
-
-                <li>💊 Vermífugo</li>
-
-            </ul>
+        <ul>
+            <li>🥣 Ração para gatos</li>
+            <li>😻 Sachês</li>
+            <li>💊 Contribuição para antipulgas</li>
+        </ul>
 
         <button class="botao-kit">
-
-            Quero este kit
-
+            Quero esta sacolinha
         </button>
-
-        </div>
 
     </div>
+
+
+    <!-- SACOLINHA PARA CÃES -->
+    <div
+        class="kit-card"
+        data-kit="Sacolinha para Cães"
+        data-valor="150">
+
+        <img
+            src="assets/img/kit-caes.png"
+            alt="Ilustração da sacolinha para cães"
+            class="imagem-kit"
+            loading="lazy">
+
+        <h3>🐶 Sacolinha para Cães</h3>
+
+        <span class="tag-kit amarelo">
+            Um presente cheio de amor
+        </span>
+
+        <p class="valor-kit">R$ 150,00</p>
+
+        <ul>
+            <li>🥣 Ração para cães</li>
+            <li>🧻 Tapetes higiênicos</li>
+            <li>💊 Contribuição para antipulgas</li>
+        </ul>
+
+        <button class="botao-kit">
+            Quero esta sacolinha
+        </button>
+
+    </div>
+
+
+    <!-- SACOLINHA COMPLETA -->
+    <div
+        class="kit-card kit-completo"
+        data-kit="Sacolinha Completa"
+        data-valor="250">
+
+        <img
+            src="assets/img/kit-completo.png"
+            alt="Ilustração da sacolinha completa para cães e gatos"
+            class="imagem-kit"
+            loading="lazy">
+
+        <h3>💛 Sacolinha Completa</h3>
+
+        <span class="tag-kit amarelo">
+            Um Natal ainda mais especial
+        </span>
+
+        <p class="valor-kit">R$ 250,00</p>
+
+        <ul>
+            <li>🥣 Ração para gatos</li>
+            <li>🥣 Ração para cães</li>
+            <li>🧻 Tapetes higiênicos</li>
+            <li>💊 Contribuição para antipulgas</li>
+        </ul>
+
+        <button class="botao-kit">
+            Quero esta sacolinha
+        </button>
+
+    </div>
+
+</div>
+
 
     <div id="resumo-doacao">
 
@@ -762,7 +294,7 @@ Cada kit representa uma forma de transformar o inverno de um pet. <br>Escolha a 
 
     <div class="texto-comprovante">
         Pagamento realizado? Envie seu comprovante pelo WhatsApp para confirmarmos sua doação. 💙
-    </p>
+    </div>
 
     <button id="botao-finalizar">
         Enviar comprovante
@@ -779,7 +311,7 @@ Cada kit representa uma forma de transformar o inverno de um pet. <br>Escolha a 
     <p class="footer-texto">
         Sua doação ajuda os animais acolhidos pelo
         <strong>O Cantinho dos Fofuchos</strong>
-        a enfrentarem o inverno com mais conforto e dignidade.
+        a terem mais saúde, conforto e qualidade de vida.
     </p>
 
     <div class="footer-realizacao">
@@ -814,7 +346,7 @@ Cada kit representa uma forma de transformar o inverno de um pet. <br>Escolha a 
     <hr class="footer-divisor">
 
     <p class="footer-final">
-        Inverno 2026 💛 Aquecendo muitas patinhas.
+    Natal 2026 💛 Espalhando carinho e esperança.
     </p>
 
 </footer>
